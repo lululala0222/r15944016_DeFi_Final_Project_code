@@ -1,0 +1,10 @@
+venue,chain,asset,ethena_deposit_musd,pool_deposits_musd,free_liquidity_musd
+Aave V3,Ink,USDT0,544.96,549.2,32.2
+Aave V4,Avalanche,USDT0,280.26,298.8,30.3
+Aave V3 Horizon,Ethereum,RLUSD,120.71,132.94,31.86
+Aave V3,Plasma,USDT0,112.02,330.5,25.5
+Aave V3,X Layer,USDT0,50.21,81.4,23.6
+Aave V3 Core,Ethereum,USDT,31.93,2512.86,517.98
+Morpho Sentora,Ethereum,PYUSD,217.17,341.4,58.0
+Morpho Sentora,Ethereum,RLUSD,185.99,272.82,116.38
+Morpho Steakhouse+Gauntlet,Base,USDC,300.12,544.26,133.44

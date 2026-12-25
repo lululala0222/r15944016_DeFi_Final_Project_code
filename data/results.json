@@ -1,0 +1,570 @@
+{
+ "arbitrage": {
+  "USDC standard": {
+   "profit": [
+    191333,
+    91333,
+    -8667
+   ],
+   "break_even_price": 0.9991,
+   "break_even_bp": 8.8
+  },
+  "USDC express": {
+   "profit": [
+    189020,
+    89070,
+    -10880
+   ],
+   "break_even_price": 0.9989,
+   "break_even_bp": 11.1
+  },
+  "USDe to USDC": {
+   "profit": [
+    191310,
+    91337,
+    -8636
+   ],
+   "break_even_price": 0.9991,
+   "break_even_bp": 8.8
+  },
+  "USDe to USDT": {
+   "profit": [
+    166206,
+    66484,
+    -33238
+   ],
+   "break_even_price": 0.9966,
+   "break_even_bp": 33.9
+  },
+  "USDe to USDC, both at 0.98": {
+   "profit": [
+    -5980,
+    -103980,
+    -201980
+   ],
+   "break_even_price": 0.9794,
+   "break_even_bp": 206.0
+  }
+ },
+ "USDe break-even price if USDC is 0.863": 0.8625,
+ "arbitrage capital": {
+  "per day": 3.2833,
+  "settled in 6 hours": 0.8208,
+  "settled in 3 days": 9.85
+ },
+ "funding": {
+  "hedged share": 0.0514,
+  "other yield": 4.7774,
+  "threshold": {
+   "now": -88.1128,
+   "w=0.5": -4.7774,
+   "w=0.9": -0.5308
+  },
+  "days covered at -20%": 440.9115
+ },
+ "events": {
+  "USDC 2023, Bitstamp": {
+   "lowest trade": 0.8053,
+   "lowest close": 0.8627,
+   "hours closed below 0.99": 44,
+   "hours": 100
+  },
+  "USDe 2025, Binance": {
+   "lowest trade": 0.65,
+   "lowest close": 0.9365,
+   "hours closed below 0.99": 1,
+   "hours": 30
+  },
+  "USDe 2025, Curve": {
+   "lowest trade": 0.9951,
+   "lowest close": 0.9993,
+   "hours closed below 0.99": 0,
+   "hours": 30
+  },
+  "USDe 2025, same hour": {
+   "Binance": 0.65,
+   "Curve": 0.9996,
+   "difference, percentage points": 34.9631,
+   "hours after Binance low until Curve low": 1,
+   "Binance hours traded below 0.99": 3
+  },
+  "USDe 2025, Binance, 100 hours": {
+   "hours": 100,
+   "hours closed below 0.99": 1,
+   "lowest close after hour 30": 0.9991
+  },
+  "USDe 2026, Binance": {
+   "lowest trade": 0.9988
+  }
+ },
+ "regression": {
+  "all": {
+   "n": 448,
+   "const": 6.4629,
+   "slope": 0.0649,
+   "se": 0.2815,
+   "t": 0.2307,
+   "r2": 0.0001,
+   "ci": [
+    -0.4868,
+    0.6167
+   ],
+   "spearman": 0.25
+  },
+  "without outlier": {
+   "n": 447,
+   "const": 5.9927,
+   "slope": 0.1257,
+   "se": 0.2723,
+   "t": 0.4615,
+   "r2": 0.0006,
+   "ci": [
+    -0.4081,
+    0.6594
+   ],
+   "spearman": 0.2522
+  }
+ },
+ "sample": {
+  "daily records": 449,
+  "daily changes": 448,
+  "main regression": 447
+ },
+ "rounding": {
+  "days with zero change": 70,
+  "slope range": [
+   0.1233,
+   0.1281
+  ],
+  "days per bin, min": [
+   160.0,
+   209.0,
+   43.0,
+   10.0
+  ],
+  "days per bin, max": [
+   184.0,
+   234.0,
+   44.0,
+   10.0
+  ]
+ },
+ "bins": {
+  "(-99,0]": [
+   209,
+   4.6502,
+   3.5,
+   19.7
+  ],
+  "(0,1]": [
+   185,
+   7.6114,
+   6.7,
+   40.4
+  ],
+  "(1,3]": [
+   43,
+   6.3233,
+   7.4,
+   22.4
+  ],
+  "(3,99]": [
+   10,
+   3.99,
+   4.7,
+   7.0
+  ]
+ },
+ "discount": {
+  "median": 5.6,
+  "p95": 15.67
+ },
+ "rolling": {
+  "1": {
+   "max": 11.0823,
+   "from": "2025-10-11",
+   "to": "2025-10-12",
+   "p99": 5.5243
+  },
+  "3": {
+   "max": 23.9147,
+   "from": "2026-04-21",
+   "to": "2026-04-24",
+   "p99": 13.7164
+  },
+  "7": {
+   "max": 34.375,
+   "from": "2026-04-19",
+   "to": "2026-04-26",
+   "p99": 27.3599
+  },
+  "30": {
+   "max": 41.8849,
+   "from": "2025-10-10",
+   "to": "2025-11-09",
+   "p99": 39.4044
+  }
+ },
+ "multiple of the committee's stress value": {
+  "3": 2.5994,
+  "7": 2.8646
+ },
+ "implied_loss": {
+  "bounds": [
+   7.8385,
+   10.2138
+  ],
+  "trough in 100M USD": {
+   "Bitstamp": 57.6667,
+   "Bitfinex": 52.0524,
+   "Coinbase": 56.1226
+  },
+  "annual return implied by buying at the trough": 1936.8337,
+  "implied probability of losing the SVB deposit": 0.399,
+  "trough with trading costs": {
+   "Bitstamp": 13.6448,
+   "Bitfinex": 12.3104,
+   "Coinbase": 13.2778
+  },
+  "hours above bounds with trading costs": {
+   "Bitstamp": [
+    9,
+    3
+   ],
+   "Bitfinex": [
+    10,
+    2
+   ],
+   "Coinbase": [
+    8,
+    1
+   ]
+  },
+  "trough at r=20%, d=7": 13.4021,
+  "phases": {
+   "before": {
+    "hours": 18,
+    "USDT": -0.172,
+    "spread": 0.113,
+    "Bitstamp": 0.0194,
+    "Bitfinex": 0.0183,
+    "Coinbase": 0.0354
+   },
+   "1": {
+    "hours": 43,
+    "USDT": -0.8222,
+    "spread": 1.0097,
+    "Bitstamp": 5.0362,
+    "Bitfinex": 5.4999,
+    "Coinbase": 5.1615
+   },
+   "2": {
+    "hours": 14,
+    "USDT": -0.4861,
+    "spread": 0.2724,
+    "Bitstamp": 0.7999,
+    "Bitfinex": 1.0103,
+    "Coinbase": 0.7689
+   },
+   "3": {
+    "hours": 12,
+    "USDT": -0.4583,
+    "spread": 0.3567,
+    "Bitstamp": 0.2143,
+    "Bitfinex": 0.3269,
+    "Coinbase": -0.0171
+   }
+  },
+  "difference": {
+   "Bitstamp 1->2": {
+    "before-after": 4.2363,
+    "with control": 4.5725,
+    "ci": [
+     3.1975,
+     6.5696
+    ]
+   },
+   "Bitstamp 2->3": {
+    "before-after": 0.5856,
+    "with control": 0.6134,
+    "ci": [
+     0.5549,
+     0.7183
+    ]
+   },
+   "Bitfinex 1->2": {
+    "before-after": 4.4897,
+    "with control": 4.8258,
+    "ci": [
+     3.5938,
+     6.4432
+    ]
+   },
+   "Bitfinex 2->3": {
+    "before-after": 0.6834,
+    "with control": 0.7111,
+    "ci": [
+     0.5816,
+     0.8564
+    ]
+   },
+   "Coinbase 1->2": {
+    "before-after": 4.3927,
+    "with control": 4.7288,
+    "ci": [
+     3.371,
+     6.3259
+    ]
+   },
+   "Coinbase 2->3": {
+    "before-after": 0.7859,
+    "with control": 0.8137,
+    "ci": [
+     0.7315,
+     0.8826
+    ]
+   }
+  },
+  "trough": {
+   "Bitstamp": 13.6975,
+   "Bitfinex": 12.364,
+   "Coinbase": 13.3308
+  },
+  "hours above bound 1": {
+   "Bitstamp": 9,
+   "Bitfinex": 10,
+   "Coinbase": 8
+  },
+  "hours above bound 2": {
+   "Bitstamp": 3,
+   "Bitfinex": 2,
+   "Coinbase": 1
+  },
+  "statement hour": {
+   "Bitstamp": [
+    3.1272,
+    1.0143
+   ],
+   "Bitfinex": [
+    3.4383,
+    1.3885
+   ],
+   "Coinbase": [
+    3.2099,
+    0.9113
+   ]
+  },
+  "gap Bitstamp-Bitfinex": [
+   0.0976,
+   0.8284,
+   3.954
+  ],
+  "USDT max": 1.015
+ },
+ "capacity h=10%": {
+  "2026-12-23": 0.5414,
+  "2026-12-24": 0.3547,
+  "2026-12-25": 0.3925,
+  "2026-04-18": 0.6254
+ },
+ "capacity h=1%": 1.0,
+ "raising W at h=10%, percentage points": {
+  "1% of supply moved from lending to cash": 1.0,
+  "1% of supply added to the reserve fund": 9.0
+ },
+ "lending": {
+  "covered deposits": 18.4337,
+  "coverage": 0.8167,
+  "static": [
+   4.8321,
+   0.2621,
+   3.3497
+  ],
+  "crowded day 0": [
+   3.2526,
+   0.1764,
+   2.2891
+  ],
+  "5 days, median": [
+   7.0747,
+   0.3838,
+   5.6424
+  ],
+  "5 days, p10": [
+   3.9078,
+   0.212,
+   2.8639
+  ],
+  "pro rata": [
+   3.089,
+   0.1676,
+   2.0063
+  ],
+  "per pool static": {
+   "Aave V3 Ink USDT0": 0.322,
+   "Aave V4 Avalanche USDT0": 0.303,
+   "Aave V3 Horizon Ethereum RLUSD": 0.3186,
+   "Aave V3 Plasma USDT0": 0.255,
+   "Aave V3 X Layer USDT0": 0.236,
+   "Aave V3 Core Ethereum USDT": 0.3193,
+   "Morpho Sentora Ethereum PYUSD": 0.58,
+   "Morpho Sentora Ethereum RLUSD": 1.1638,
+   "Morpho Steakhouse+Gauntlet Base USDC": 1.3344
+  }
+ },
+ "ladder": {
+  "all": {
+   "1 day, cash": {
+    "have": 12.394,
+    "need": 5.6077,
+    "cover": 2.2102,
+    "gap": 0,
+    "tolerable haircut": null
+   },
+   "3 days, cash": {
+    "have": 12.394,
+    "need": 12.1008,
+    "cover": 1.0242,
+    "gap": 0,
+    "tolerable haircut": null
+   },
+   "7 days, cash": {
+    "have": 12.394,
+    "need": 17.3938,
+    "cover": 0.7126,
+    "gap": 4.9998,
+    "tolerable haircut": 0.1099
+   },
+   "30 days, cash": {
+    "have": 12.394,
+    "need": 21.1938,
+    "cover": 0.5848,
+    "gap": 8.7998,
+    "tolerable haircut": 0.0656
+   },
+   "3 days, static": {
+    "have": 17.2261,
+    "need": 12.1008,
+    "cover": 1.4235,
+    "gap": 0,
+    "tolerable haircut": null
+   },
+   "3 days, crowded": {
+    "have": 15.6466,
+    "need": 12.1008,
+    "cover": 1.293,
+    "gap": 0,
+    "tolerable haircut": null
+   },
+   "7 days, median": {
+    "have": 19.4687,
+    "need": 17.3938,
+    "cover": 1.1193,
+    "gap": 0,
+    "tolerable haircut": null
+   },
+   "7 days, p10": {
+    "have": 16.3018,
+    "need": 17.3938,
+    "cover": 0.9372,
+    "gap": 1.0919,
+    "tolerable haircut": 0.3612
+   }
+  },
+  "without RLUSD": {
+   "1 day, cash": {
+    "have": 9.276,
+    "need": 5.6077,
+    "cover": 1.6542,
+    "gap": 0,
+    "tolerable haircut": null
+   },
+   "3 days, cash": {
+    "have": 9.276,
+    "need": 12.1008,
+    "cover": 0.7666,
+    "gap": 2.8248,
+    "tolerable haircut": 0.1793
+   },
+   "7 days, cash": {
+    "have": 9.276,
+    "need": 17.3938,
+    "cover": 0.5333,
+    "gap": 8.1178,
+    "tolerable haircut": 0.0707
+   },
+   "30 days, cash": {
+    "have": 9.276,
+    "need": 21.1938,
+    "cover": 0.4377,
+    "gap": 11.9178,
+    "tolerable haircut": 0.0492
+   },
+   "3 days, static": {
+    "have": 12.6257,
+    "need": 12.1008,
+    "cover": 1.0434,
+    "gap": 0,
+    "tolerable haircut": null
+   },
+   "3 days, crowded": {
+    "have": 11.5651,
+    "need": 12.1008,
+    "cover": 0.9557,
+    "gap": 0.5358,
+    "tolerable haircut": 0.5354
+   },
+   "7 days, median": {
+    "have": 14.9184,
+    "need": 17.3938,
+    "cover": 0.8577,
+    "gap": 2.4753,
+    "tolerable haircut": 0.1996
+   },
+   "7 days, p10": {
+    "have": 12.1399,
+    "need": 17.3938,
+    "cover": 0.6979,
+    "gap": 5.2538,
+    "tolerable haircut": 0.1051
+   }
+  }
+ },
+ "weekly liquid share": {
+  "5 days, median": 0.3848,
+  "5 days, p10": 0.3222
+ },
+ "dashboard 2026-12-25": {
+  "stablecoins": 1304.79,
+  "stablecoins, share of listed total": 0.2602,
+  "RLUSD, share of listed total": 0.0622,
+  "displayed shares, sum": 98.3,
+  "available for redemption": 1262.44
+ },
+ "loop": {
+  "Ethena share of deposits in the two pools": 0.9731,
+  "theta by capture share": {
+   "1.000": {
+    "all": 0.3185,
+    "strict": 0.3791,
+    "most recoverable, strict": 6.6
+   },
+   "0.945": {
+    "all": 0.3371,
+    "strict": 0.4011,
+    "most recoverable, strict": 6.237
+   },
+   "0.650": {
+    "all": 0.49,
+    "strict": 0.5832,
+    "most recoverable, strict": 4.29
+   }
+  },
+  "7-day gap": 4.9998,
+  "theta that closes the 7-day gap": 0.3185,
+  "with 6.6 lent against USDe": 0.3791,
+  "April collateral exit / supply fall": 0.8991,
+  "loss threshold": 0.1097,
+  "loss amplification": 1.2078
+ }
+}

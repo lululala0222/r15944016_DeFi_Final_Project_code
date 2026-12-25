@@ -1,0 +1,44 @@
+name,value,unit,as_of,source
+usdc_usd,0.999729,USD,2026-12-24 13:11 UTC,CoinGecko
+usdt_usd,0.999217,USD,2026-12-24 13:11 UTC,CoinGecko
+fee_usdc_express,0.0005,ratio,2026-12-23,Circle Help Center KB0010644
+fee_usde_to_usdc,0,ratio,2026-12-23,Ethena fees dashboard
+fee_usde_to_usdt,0.002,ratio,2026-12-23,Ethena fees dashboard
+usdc_settlement_days,2,days,2026-12-23,Circle Help Center KB0010644
+lending_assets,22.6,100M USD,2026-12-24 07:00 UTC,Ethena backing assets dashboard
+lending_yield,4.7,percent,2026-12-24 07:00 UTC,Ethena backing assets dashboard
+stablecoin_assets,12.9,100M USD,2026-12-24 07:00 UTC,"Ethena backing assets dashboard, category Liquid Stables (includes USDtb and USDG)"
+stablecoin_yield,4.1,percent,2026-12-24 07:00 UTC,Ethena backing assets dashboard
+institutional_assets,6.1,100M USD,2026-12-24 07:00 UTC,Ethena backing assets dashboard
+institutional_yield,6.0,percent,2026-12-24 07:00 UTC,Ethena backing assets dashboard (midpoint of 5-7%)
+rwa_assets,5.8,100M USD,2026-12-24 07:00 UTC,Ethena backing assets dashboard
+rwa_yield,5.3,percent,2026-12-24 07:00 UTC,Ethena backing assets dashboard
+hedged_assets,2.57,100M USD,2026-12-24 07:00 UTC,Ethena backing assets dashboard
+reserve_fund,0.6209,100M USD,2026-12-24 12:58 UTC,Ethena transparency dashboard
+usdc_reserves_2023,421,100M USD,2023-03-11,Circle via Decrypt
+svb_deposit_2023,33,100M USD,2023-03-11,Circle via Decrypt
+non_bny_deposit_2023,43,100M USD,2023-03-11,Circle via Decrypt
+usde_supply,50.6,100M USDe,2026-12-24 12:58 UTC,Ethena transparency dashboard
+coverage_dec23,1.0316,ratio,2026-12-23,Ethena transparency dashboard
+coverage_dec24,1.0122,ratio,2026-12-24 12:58 UTC,Ethena transparency dashboard
+coverage_dec25,1.0164,ratio,2026-12-25,Ethena transparency dashboard
+coverage_april,1.011,ratio,2026-04 (before the event),Ethena March and April 2026 governance update
+cash,12.394,100M USD,2026-12-24,"Ethena backing assets dashboard, block USDe Redemption Available Stablecoins (RLUSD, USDT, USDC, PYUSD)"
+cash_share_dec23,0.257,ratio,2026-12-23,Ethena backing assets dashboard
+cash_rlusd,3.118,100M USD,2026-12-24 07:00 UTC,Ethena backing assets dashboard
+cash_april,30.7,100M USD,2026-04-18,Blockworks Advisory
+supply_april,58.32,100M USDe,2026-04-18,DefiLlama
+lending_total,22.572,100M USD,2026-12-24 22:00 UTC,Ethena backing assets dashboard
+capture_share,0.65,ratio,2026-12-01,Blockworks Advisory (forum post 889)
+capture_share_sole_supplier,0.945,ratio,2026-12-01,"Blockworks Advisory (forum post 889), Aave Horizon RLUSD"
+repay_5d_median,0.28,ratio,2026-12-01,Blockworks Advisory (forum post 889)
+repay_5d_p10,0.048,ratio,2026-12-01,Blockworks Advisory (forum post 889)
+loop_collateral,8.704,100M USD,2026-12-24 13:17 UTC,Aavescan (Ink and Avalanche)
+loop_borrowed,7.855,100M USD,2026-12-24 13:17 UTC,Aavescan (Ink and Avalanche)
+loop_borrowed_strict,6.6,100M USD,2026-12-24 13:17 UTC,Aavescan (net of non-USDe collateral)
+april_collateral_exit,18,100M USD,2026-04,Bitquery Research
+april_supply_start,58.24,100M USDe,2026-04-19,DefiLlama
+april_supply_end,38.22,100M USDe,2026-04-26,DefiLlama
+april_redemption,19.7,100M USD,2026-04-19 to 2026-04-24,Blockworks Advisory
+usde_stress_p99_3d,9.2,percent,2024-01 to 2026-02,Ethena Risk Committee (forum post 759)
+usde_stress_p99_7d,12.0,percent,2024-01 to 2026-02,Ethena Risk Committee (forum post 759)
